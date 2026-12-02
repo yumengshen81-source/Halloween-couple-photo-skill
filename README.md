@@ -16,6 +16,12 @@ Built as a single, self-contained `SKILL.md`. No separate image files, JSON data
 4. The agent compiles a **fixed master prompt** from the matched references and calls an available image generation/editing tool.
 5. You get a finished **3:4 vertical** couple image in your chosen medium: photography, vintage print cover, or retro game visuals.
 
+## Examples
+
+| AI Boyfriend | AI Girlfriend |
+|---|---|
+| ![boy](examples/boy.jpg) | ![girl](examples/girl.jpg) |
+
 ## Design Highlights
 
 - **Component-level separation**: identity input, character design, environment, interaction, and visual style are treated as independent layers, each with its own transfer rules (`keep` / `optional` / `discard_with_reason`).
